@@ -1,6 +1,6 @@
 ## 👋 About Me:
 
-I'm a Data Analyst and Data Science graduate who enjoys turning raw data and business requirements into clear, reliable, decision-ready insights. I currently work across end-to-end analytics from translating Business Requirements Documents (BRDs) into KPIs, to cleaning and modeling data in Python and MySQL, to building interactive Power BI dashboards. I value clean data pipelines, solid SQL fundamentals, and building practical analytics and AI tools that solve real-world problems.
+I'm a Data Analyst and Data Science graduate who enjoys turning raw data and business requirements into clear, reliable, decision-ready insights. I currently work across end-to-end analytics—from translating Business Requirements Documents (BRDs) into KPIs, to cleaning and modeling data in Python and MySQL, to building interactive Power BI dashboards. I value clean data pipelines, solid SQL fundamentals, and building practical analytics and AI tools that solve real-world problems.
 
 ---
 
@@ -20,4 +20,3 @@ I'm a Data Analyst and Data Science graduate who enjoys turning raw data and bus
 ![Docker](https://shields.io)
 ![Git](https://shields.io)
 ![GitHub](https://shields.io)
-
