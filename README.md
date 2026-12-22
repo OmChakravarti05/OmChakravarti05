@@ -1,7 +1,7 @@
 
 ## 👋 About Me:
 
-I'm **Om Jitendra Chakravarti**, a AI & Data Science graduate and Data Analyst passionate about transforming raw data into meaningful insights and building intelligent solutions. I work across data analytics, business intelligence, predictive modeling and AI application development. My interests include Python, SQL, Power BI, Machine Learning, Generative AI and LLM-based applications. I enjoy solving real-world problems through clean data pipelines, analytical thinking and practical technology.
+I'm **Om Jitendra Chakravarti**, AI & Data Science graduate and Data Analyst passionate about transforming raw data into meaningful insights and building intelligent solutions. I work across data analytics, business intelligence, predictive modeling and AI application development. My interests include Python, SQL, Power BI, Machine Learning, Generative AI and LLM-based applications. I enjoy solving real-world problems through clean data pipelines, analytical thinking and practical technology.
 
 ---
 
